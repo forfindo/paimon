@@ -19,7 +19,8 @@ import { resolve } from "node:path";
 const bot = new SnowLumaWebSocketClient({
   url: 'ws://127.0.0.1:3001',
   accessToken: 'vAonhNthREIkgo6TXD5fGMJa71xvd9RiDmV-DCsF8Ac',
-  reconnect: true
+  reconnect: true,
+  requestTimeoutMs: 300_000,
 });
 
 process.on("SIGHUP", () => process.exit())
