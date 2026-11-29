@@ -1,0 +1,19 @@
+app.ts
+  s_2a72ba130794ad::t_864d8955d85f0e 22-23
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "c5145dbd2070b2c296047e5f18640bf5de4ab98c",
+  "prompts": {},
+  "sessions": {
+    "s_2a72ba130794ad": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_ddaa36de5ffet91de1mrn4e1xz",
+        "model": "deepseek-flash"
+      },
+      "human_author": "forfindo <3530766280@qq.com>"
+    }
+  }
+}
