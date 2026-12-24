@@ -15,8 +15,8 @@ importers:
         specifier: 0.0.4
         version: 0.0.4
       '@xopenbot/plugin':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
     devDependencies:
       '@types/node':
         specifier: ^26.6.5
@@ -28,8 +28,8 @@ importers:
         specifier: 0.0.4
         version: 0.0.4
       '@xopenbot/plugin':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       https-proxy-agent:
         specifier: 9.1.0
         version: 9.1.0
@@ -50,11 +50,11 @@ importers:
         specifier: 0.0.4
         version: 0.0.4
       '@xopenbot/plugin':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
       '@xopenbot/sandbox':
-        specifier: 1.0.0
-        version: 1.0.0
+        specifier: 1.0.1
+        version: 1.0.1
 
   plugins/yunzai-xbot-plugin:
     dependencies:
@@ -526,11 +526,11 @@ packages:
   '@xopenbot/onebot@0.0.4':
     resolution: {integrity: sha512-PcW9hDh5RoodGjmm6N694bVkiS8gyxRiNltYRSSt8vbxs4XjnzxL2ErzKL9G1/H+3vHIP+P1IXX4nRM0cHCDZQ==}
 
-  '@xopenbot/plugin@1.0.0':
-    resolution: {integrity: sha512-9C4RS9T9xYSzmP4thHdv6HdDDtnvX07ekLA83VE+9+9Ueqm6QsD2bzjOLTLFixB1hSTZ8y7N/1b2VgomdraoKw==}
+  '@xopenbot/plugin@1.0.1':
+    resolution: {integrity: sha512-U+pnM53ArJxMuEka+cD3rkZqjZfb3XiyYupVbw83Jbbv1iIqhT00NgHugs7rK/Iqsc21ilhJnqvDBleGFZyJcA==}
 
-  '@xopenbot/sandbox@1.0.0':
-    resolution: {integrity: sha512-lFC8/RejGNxD/wggwqTkQZHlisnJCaqNsfD/hPL/E9lH9cR7U/DtWqHIO1FejCeklyf6ox1jjer6ioxs0fjjag==}
+  '@xopenbot/sandbox@1.0.1':
+    resolution: {integrity: sha512-PqBGuvX6d/nyjym2FrTjd5iTchz8wFOeBdmoa3L6mPp9a+yWA0ItolVTD08naXcJtPRkNEGEVt3+CtJqMIP+WA==}
 
   abbrev@1.1.1:
     resolution: {integrity: sha512-nne9/IiQ/hzIhY6pdDnbBtz7DjPTKrY00P/zvPSm5pOFkl6xuGrGnXn/VtTNNfNtAfZ9/1RtehkszU9qcTii0Q==}
@@ -2570,14 +2570,14 @@ snapshots:
 
   '@xopenbot/onebot@0.0.4': {}
 
-  '@xopenbot/plugin@1.0.0':
+  '@xopenbot/plugin@1.0.1':
     dependencies:
       '@xopenbot/onebot': 0.0.4
       node-schedule: 2.1.2
       shell-quote: 1.12.0
       yargs-parser: 22.0.0
 
-  '@xopenbot/sandbox@1.0.0':
+  '@xopenbot/sandbox@1.0.1':
     dependencies:
       '@xopenbot/onebot': 0.0.4
       http-proxy-agent: 9.1.0
