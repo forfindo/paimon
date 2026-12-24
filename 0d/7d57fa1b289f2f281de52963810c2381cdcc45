@@ -1,0 +1,20 @@
+package.json
+  h_7037025082b470 18
+plugins/pixiv-xbot-plugin
+  h_7037025082b470 1
+plugins/sandbox-xbot-plugin
+  h_7037025082b470 1
+pnpm-lock.yaml
+  h_7037025082b470 18-19,31-32,53-54,56-57,529-530,532-533,2573,2580
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "0d7d57fa1b289f2f281de52963810c2381cdcc45",
+  "prompts": {},
+  "humans": {
+    "h_7037025082b470": {
+      "author": "forfindo <3530766280@qq.com>"
+    }
+  }
+}
